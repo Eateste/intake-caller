@@ -1,0 +1,14 @@
+name: Control - reopened
+
+on:
+  issues:
+    types: [reopened]
+
+permissions: {}
+
+jobs:
+  add-to-project:
+    uses: Eateste/.github/.github/workflows/add-issue-to-project.yml@4b3230d6375895d632b473e3c62875c0634b7663
+    secrets:
+      PROJECT_APP_CLIENT_ID: ${{ secrets.PROJECT_APP_CLIENT_ID }}
+      PROJECT_APP_PRIVATE_KEY: ${{ secrets.PROJECT_APP_PRIVATE_KEY }}
